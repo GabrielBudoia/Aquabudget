@@ -1,0 +1,393 @@
+openapi: 3.0.3
+info:
+  title: AquaBudget API
+  description: Water Treatment Plant Project Cost Estimation API
+  version: 1.0.0
+  contact:
+    name: AquaBudget Team
+
+servers:
+  - url: http://localhost:8080
+    description: Development
+
+paths:
+  /api/projects:
+    post:
+      tags: [Projects]
+      summary: Create a new WTP project
+      operationId: createProject
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ProjectCreateRequest'
+      responses:
+        '201':
+          description: Project created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ProjectResponse'
+        '400':
+          description: Validation error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+
+  /api/projects/{id}:
+    get:
+      tags: [Projects]
+      summary: Get project details
+      operationId: getProject
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Project found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ProjectResponse'
+        '404':
+          description: Project not found
+
+  /api/projects/{id}/budget/calculate:
+    post:
+      tags: [Budget]
+      summary: Calculate project budget
+      operationId: calculateBudget
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/BudgetCalculateRequest'
+      responses:
+        '200':
+          description: Budget calculated
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/BudgetResponse'
+        '404':
+          description: Project not found
+        '422':
+          description: Calculation error
+
+  /api/projects/{id}/budget:
+    get:
+      tags: [Budget]
+      summary: Get project budget
+      operationId: getBudget
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: string
+            format: uuid
+      responses:
+        '200':
+          description: Budget found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/BudgetResponse'
+        '404':
+          description: Budget not found
+
+  /api/technologies:
+    get:
+      tags: [Technologies]
+      summary: List treatment technologies
+      operationId: listTechnologies
+      parameters:
+        - name: sourceType
+          in: query
+          schema:
+            type: string
+            enum: [RIVER, GROUNDWATER, SEAWATER, WASTEWATER]
+        - name: category
+          in: query
+          schema:
+            type: string
+            enum: [PRETREATMENT, PRIMARY, SECONDARY, TERTIARY, DISINFECTION, ADVANCED]
+      responses:
+        '200':
+          description: Technologies list
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/TechnologyResponse'
+
+  /api/budget/export/{format}:
+    post:
+      tags: [Budget]
+      summary: Export budget report
+      operationId: exportBudget
+      parameters:
+        - name: format
+          in: path
+          required: true
+          schema:
+            type: string
+            enum: [pdf, excel]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/BudgetExportRequest'
+      responses:
+        '200':
+          description: File download
+          content:
+            application/pdf: {}
+            application/vnd.openxmlformats-officedocument.spreadsheetml.sheet: {}
+        '404':
+          description: Budget not found
+
+components:
+  schemas:
+    ProjectCreateRequest:
+      type: object
+      required: [name, projectType, capacityM3PerDay, waterSource, selectedTechnologyIds]
+      properties:
+        name:
+          type: string
+          maxLength: 200
+        location:
+          type: string
+        projectType:
+          type: string
+          enum: [INDUSTRIAL, MUNICIPAL]
+        capacityM3PerDay:
+          type: number
+          minimum: 0
+          exclusiveMinimum: true
+        waterSource:
+          $ref: '#/components/schemas/WaterSourceRequest'
+        selectedTechnologyIds:
+          type: array
+          items:
+            type: string
+            format: uuid
+          minItems: 1
+
+    WaterSourceRequest:
+      type: object
+      required: [sourceType]
+      properties:
+        sourceType:
+          type: string
+          enum: [RIVER, GROUNDWATER, SEAWATER, WASTEWATER]
+        turbidityNtu:
+          type: number
+        tdsMgL:
+          type: number
+        ph:
+          type: number
+          minimum: 0
+          maximum: 14
+        hardnessMgL:
+          type: number
+        ironMgL:
+          type: number
+        manganeseMgL:
+          type: number
+        bacterialCount:
+          type: number
+        temperature:
+          type: number
+
+    BudgetCalculateRequest:
+      type: object
+      properties:
+        contingencyPercent:
+          type: number
+          minimum: 0
+          maximum: 50
+          default: 15
+        electricityRatePerKwh:
+          type: number
+          default: 0.10
+        operatingDaysPerYear:
+          type: integer
+          minimum: 1
+          maximum: 366
+          default: 365
+        plantUtilizationFactor:
+          type: number
+          minimum: 0.1
+          maximum: 1.0
+          default: 0.90
+
+    BudgetExportRequest:
+      type: object
+      required: [projectId]
+      properties:
+        projectId:
+          type: string
+          format: uuid
+
+    ProjectResponse:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        name:
+          type: string
+        location:
+          type: string
+        projectType:
+          type: string
+        capacityM3PerDay:
+          type: number
+        waterSource:
+          $ref: '#/components/schemas/WaterSourceResponse'
+        selectedTechnologies:
+          type: array
+          items:
+            $ref: '#/components/schemas/TechnologyResponse'
+        budgetId:
+          type: string
+          format: uuid
+          nullable: true
+        createdAt:
+          type: string
+          format: date-time
+        updatedAt:
+          type: string
+          format: date-time
+
+    WaterSourceResponse:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        sourceType:
+          type: string
+        turbidityNtu:
+          type: number
+        tdsMgL:
+          type: number
+        ph:
+          type: number
+        hardnessMgL:
+          type: number
+        ironMgL:
+          type: number
+        manganeseMgL:
+          type: number
+        bacterialCount:
+          type: number
+        temperature:
+          type: number
+
+    TechnologyResponse:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        name:
+          type: string
+        category:
+          type: string
+        baseCostPerM3PerDay:
+          type: number
+        energyKwhPerM3:
+          type: number
+        chemicalCostPerM3:
+          type: number
+        description:
+          type: string
+        applicableSources:
+          type: array
+          items:
+            type: string
+
+    BudgetResponse:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        projectId:
+          type: string
+          format: uuid
+        lines:
+          type: array
+          items:
+            $ref: '#/components/schemas/BudgetLineResponse'
+        totalCapex:
+          type: number
+        totalAnnualOpex:
+          type: number
+        contingencyPercent:
+          type: number
+        contingencyAmount:
+          type: number
+        grandTotal:
+          type: number
+        opexToCapexRatio:
+          type: number
+        calculatedAt:
+          type: string
+          format: date-time
+
+    BudgetLineResponse:
+      type: object
+      properties:
+        id:
+          type: string
+          format: uuid
+        technologyName:
+          type: string
+        technologyCategory:
+          type: string
+        quantity:
+          type: number
+        unitCost:
+          type: number
+        subtotalCapex:
+          type: number
+        annualOpex:
+          type: number
+        category:
+          type: string
+
+    ErrorResponse:
+      type: object
+      properties:
+        status:
+          type: integer
+        error:
+          type: string
+        message:
+          type: string
+        timestamp:
+          type: string
+          format: date-time
+        fieldErrors:
+          type: object
+          additionalProperties:
+            type: string
+          nullable: true

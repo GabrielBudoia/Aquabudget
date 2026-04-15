@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(java -version)",
+      "Bash(mvn compile:*)",
+      "Bash(./mvnw.cmd compile:*)",
+      "Bash(where mvn:*)",
+      "Bash(cp /c/Users/gabbu/Desktop/TFG/aquasense-backend/mvnw /c/Users/gabbu/Aquabudget/backend/mvnw)",
+      "Bash(cp /c/Users/gabbu/Desktop/TFG/aquasense-backend/mvnw.cmd /c/Users/gabbu/Aquabudget/backend/mvnw.cmd)",
+      "Bash(chmod +x mvnw)",
+      "Bash(./mvnw compile:*)",
+      "Bash(./mvnw dependency:resolve -Dartifact=com.openhtmltopdf:openhtmltopdf-pdfbox:1.0.10 -U)"
+    ]
+  }
+}

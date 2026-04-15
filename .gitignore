@@ -1,0 +1,104 @@
+# ============================================================
+# Aquabudget — .gitignore
+# Cobre: Java/Maven, Node.js/Vite, credenciais e artefactos
+# ============================================================
+
+# ----------------------------
+# Credenciais e dados sensíveis
+# ----------------------------
+.env
+*.env
+.env.local
+.env.*.local
+config.local.*
+secrets.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# ----------------------------
+# Node.js / Frontend
+# ----------------------------
+node_modules/
+dist/
+dist-ssr/
+build/
+.next/
+out/
+.nuxt/
+.output/
+*.local
+
+# Logs npm/yarn/pnpm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ----------------------------
+# Java / Maven / Spring Boot
+# ----------------------------
+target/
+*.jar
+*.war
+*.ear
+*.class
+*.nar
+hs_err_pid*
+replay_pid*
+
+# Maven wrapper cache
+.mvn/repository/
+
+# ----------------------------
+# Logs de aplicação
+# ----------------------------
+logs/
+*.log
+execucao.txt
+
+# ----------------------------
+# IDEs e editores
+# ----------------------------
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+
+# ----------------------------
+# Python (motor de simulação)
+# ----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+
+# ----------------------------
+# Docker
+# ----------------------------
+# Não ignorar os Dockerfiles, mas ignorar volumes locais
+
+# ----------------------------
+# Outputs temporários
+# ----------------------------
+tmp/
+temp/
+downloads/
+informes/
