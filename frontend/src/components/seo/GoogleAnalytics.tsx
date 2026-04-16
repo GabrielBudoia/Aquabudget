@@ -47,10 +47,4 @@ export function GoogleAnalytics() {
   return null
 }
 
-// Tipagem global para window.gtag
-declare global {
-  interface Window {
-    gtag?: (...args: unknown[]) => void
-    dataLayer?: unknown[]
-  }
-}
+// Tipagem via src/types/gtag.d.ts

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "industrial",
+    "label": "Industrial",
+    "description": "Tratamento de efluentes industriais (alimentar, químico, farmacêutico).",
+    "icon": "factory"
+  },
+  {
+    "id": "municipal",
+    "label": "Municipal",
+    "description": "Estações de tratamento de água (ETA) para abastecimento público.",
+    "icon": "building-2"
+  },
+  {
+    "id": "ETAR",
+    "label": "ETAR",
+    "description": "Estações de tratamento de águas residuais urbanas ou domésticas.",
+    "icon": "waves"
+  }
+]

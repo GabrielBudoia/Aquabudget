@@ -1,0 +1,32 @@
+[
+  {
+    "id": "surface-water",
+    "label": "Água superficial (rio/lago)",
+    "parameters": { "bod": 3, "cod": 12, "tss": 25, "tn": 2.5, "tp": 0.3 }
+  },
+  {
+    "id": "groundwater",
+    "label": "Água subterrânea",
+    "parameters": { "bod": 1, "cod": 5, "tss": 5, "tn": 1.5, "tp": 0.1 }
+  },
+  {
+    "id": "municipal-primary",
+    "label": "Efluente municipal (tratamento primário)",
+    "parameters": { "bod": 150, "cod": 300, "tss": 120, "tn": 35, "tp": 6 }
+  },
+  {
+    "id": "municipal-secondary",
+    "label": "Efluente municipal (tratamento secundário)",
+    "parameters": { "bod": 25, "cod": 80, "tss": 35, "tn": 15, "tp": 2 }
+  },
+  {
+    "id": "industrial-food",
+    "label": "Efluente industrial — agroalimentar",
+    "parameters": { "bod": 800, "cod": 1800, "tss": 600, "tn": 80, "tp": 15 }
+  },
+  {
+    "id": "industrial-chemical",
+    "label": "Efluente industrial — químico/petroquímico",
+    "parameters": { "bod": 400, "cod": 2500, "tss": 300, "tn": 45, "tp": 8 }
+  }
+]

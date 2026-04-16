@@ -1,0 +1,48 @@
+{
+  "new_project": "Novo Projeto",
+  "edit_project": "Editar Projeto",
+  "steps": {
+    "step1": "Dados do Cliente",
+    "step2": "Tipo de Projeto",
+    "step3": "Caudal",
+    "step4": "Qualidade da Água"
+  },
+  "fields": {
+    "client_name": "Nome do Cliente",
+    "project_name": "Nome do Projeto",
+    "location": "Localização",
+    "notes": "Observações",
+    "project_type": "Tipo de Projeto",
+    "flow_rate": "Caudal de Projeto",
+    "flow_rate_hint": "Introduza o caudal em m³/dia",
+    "water_quality": "Qualidade da Água de Entrada"
+  },
+  "placeholders": {
+    "client_name": "Ex: EPAL S.A.",
+    "project_name": "Ex: ETAR do Barreiro",
+    "location": "Ex: Barreiro, Portugal",
+    "notes": "Notas adicionais sobre o projeto..."
+  },
+  "flow_conversion": {
+    "title": "Conversão automática",
+    "m3_per_day": "m³/dia",
+    "m3_per_hour": "m³/h",
+    "liters_per_second": "L/s"
+  },
+  "type_cards": {
+    "industrial": {
+      "label": "Industrial",
+      "description": "Tratamento de efluentes industriais (alimentar, químico, farmacêutico)."
+    },
+    "municipal": {
+      "label": "Municipal",
+      "description": "Estações de tratamento de água (ETA) para abastecimento público."
+    },
+    "ETAR": {
+      "label": "ETAR",
+      "description": "Estações de tratamento de águas residuais urbanas ou domésticas."
+    }
+  },
+  "draft_saved": "Rascunho guardado automaticamente",
+  "created_success": "Projeto criado com sucesso!"
+}

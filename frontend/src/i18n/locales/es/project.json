@@ -1,0 +1,48 @@
+{
+  "new_project": "Nuevo Proyecto",
+  "edit_project": "Editar Proyecto",
+  "steps": {
+    "step1": "Datos del Cliente",
+    "step2": "Tipo de Proyecto",
+    "step3": "Caudal",
+    "step4": "Calidad del Agua"
+  },
+  "fields": {
+    "client_name": "Nombre del Cliente",
+    "project_name": "Nombre del Proyecto",
+    "location": "Ubicación",
+    "notes": "Observaciones",
+    "project_type": "Tipo de Proyecto",
+    "flow_rate": "Caudal de Proyecto",
+    "flow_rate_hint": "Introduzca el caudal en m³/día",
+    "water_quality": "Calidad del Agua de Entrada"
+  },
+  "placeholders": {
+    "client_name": "Ej: ACUAMED S.A.",
+    "project_name": "Ej: EDAR de Barreiro",
+    "location": "Ej: Madrid, España",
+    "notes": "Notas adicionales sobre el proyecto..."
+  },
+  "flow_conversion": {
+    "title": "Conversión automática",
+    "m3_per_day": "m³/día",
+    "m3_per_hour": "m³/h",
+    "liters_per_second": "L/s"
+  },
+  "type_cards": {
+    "industrial": {
+      "label": "Industrial",
+      "description": "Tratamiento de efluentes industriales (alimentario, químico, farmacéutico)."
+    },
+    "municipal": {
+      "label": "Municipal",
+      "description": "Estaciones de tratamiento de agua (ETA) para abastecimiento público."
+    },
+    "ETAR": {
+      "label": "EDAR",
+      "description": "Estaciones depuradoras de aguas residuales urbanas o domésticas."
+    }
+  },
+  "draft_saved": "Borrador guardado automáticamente",
+  "created_success": "¡Proyecto creado con éxito!"
+}

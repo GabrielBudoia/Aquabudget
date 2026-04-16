@@ -1,0 +1,39 @@
+# Build
+target/
+build/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# Environment
+.env
+*.env
+config.local.*
+secrets.*
+
+# Keys / certs
+*.pem
+*.key
+*.p12
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven wrapper (jar is downloaded)
+!.mvn/wrapper/maven-wrapper.properties
+.mvn/wrapper/maven-wrapper.jar

@@ -1,0 +1,24 @@
+{
+  "title": "Configurador de Tecnologias",
+  "subtitle": "Selecione as tecnologias de tratamento para este projeto",
+  "categories": {
+    "filtration": "Filtração",
+    "disinfection": "Desinfeção",
+    "biological": "Tratamento Biológico",
+    "sludge": "Tratamento de Lamas"
+  },
+  "card": {
+    "unit_cost": "{{value}}/m³·dia",
+    "opex_pct": "OPEX: {{value}}%/ano do CAPEX",
+    "selected": "Selecionada"
+  },
+  "cost_impact": {
+    "label": "CAPEX estimado com seleção atual",
+    "technologies_selected": "{{count}} tecnologia(s) selecionada(s)"
+  },
+  "contingency": {
+    "label": "Contingência",
+    "hint": "Margem de segurança sobre o CAPEX total ({{min}}%–{{max}}%)"
+  },
+  "no_results": "Nenhuma tecnologia encontrada para este tipo de projeto."
+}

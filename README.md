@@ -1,12 +1,12 @@
 # Aquabudget
 
-[![Frontend Deploy](https://github.com/USERNAME/aquabudget/actions/workflows/frontend-deploy.yml/badge.svg)](https://github.com/USERNAME/aquabudget/actions/workflows/frontend-deploy.yml)
-[![Backend CI](https://github.com/USERNAME/aquabudget/actions/workflows/backend-ci.yml/badge.svg)](https://github.com/USERNAME/aquabudget/actions/workflows/backend-ci.yml)
+[![Frontend Deploy](https://github.com/GabrielBudoia/Aquabudget/actions/workflows/frontend-deploy.yml/badge.svg)](https://github.com/GabrielBudoia/Aquabudget/actions/workflows/frontend-deploy.yml)
+[![Backend CI](https://github.com/GabrielBudoia/Aquabudget/actions/workflows/backend-ci.yml/badge.svg)](https://github.com/GabrielBudoia/Aquabudget/actions/workflows/backend-ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Aplicação web para criação e gestão de orçamentos profissionais. Permite criar um orçamento completo em menos de 5 minutos, com exportação para PDF de aspeto profissional.
 
-**Demo:** [https://USERNAME.github.io/aquabudget](https://USERNAME.github.io/aquabudget)
+**Demo:** [https://GabrielBudoia.github.io/Aquabudget](https://GabrielBudoia.github.io/Aquabudget)
 
 ---
 
@@ -44,8 +44,8 @@ Aplicação web para criação e gestão de orçamentos profissionais. Permite c
 ### 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/USERNAME/aquabudget.git
-cd aquabudget
+git clone https://github.com/GabrielBudoia/Aquabudget.git
+cd Aquabudget
 ```
 
 ### 2. Configurar variáveis de ambiente

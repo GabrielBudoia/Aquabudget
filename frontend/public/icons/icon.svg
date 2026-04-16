@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Fundo -->
+  <rect width="512" height="512" rx="96" fill="#0c1a2e"/>
+  <!-- Gota de água estilizada -->
+  <path
+    d="M256 100
+       C256 100 160 220 160 300
+       C160 353 203 396 256 396
+       C309 396 352 353 352 300
+       C352 220 256 100 256 100Z"
+    fill="#0ea5e9"
+    opacity="0.9"
+  />
+  <!-- Reflexo interior -->
+  <path
+    d="M220 280
+       C220 280 210 305 228 322"
+    stroke="#7dd3fc"
+    stroke-width="12"
+    stroke-linecap="round"
+    fill="none"
+    opacity="0.7"
+  />
+</svg>

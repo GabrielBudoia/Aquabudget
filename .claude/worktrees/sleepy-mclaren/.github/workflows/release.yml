@@ -1,0 +1,46 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*.*.*'
+
+permissions:
+  contents: write
+
+jobs:
+  create-release:
+    name: Build JAR & Criar GitHub Release
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout código (histórico completo para release notes)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Java 21 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+
+      - name: Cache pacotes Maven
+        uses: actions/cache@v4
+        with:
+          path: ~/.m2
+          key: ${{ runner.os }}-m2-${{ hashFiles('backend/**/pom.xml') }}
+          restore-keys: |
+            ${{ runner.os }}-m2-
+
+      - name: Build JAR (sem testes — já validado no backend-ci)
+        working-directory: backend
+        run: mvn -B package -DskipTests --no-transfer-progress
+
+      - name: Criar GitHub Release com release notes automáticas
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: backend/target/*.jar
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

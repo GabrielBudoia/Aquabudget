@@ -1,0 +1,168 @@
+{
+  "info": {
+    "name": "AquaBudget API",
+    "description": "Water Treatment Plant Cost Estimation API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080"
+    },
+    {
+      "key": "projectId",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Technologies",
+      "item": [
+        {
+          "name": "List All Technologies",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/technologies"
+          }
+        },
+        {
+          "name": "List Technologies by Source",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/technologies?sourceType=RIVER"
+          }
+        },
+        {
+          "name": "List Technologies by Category",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/technologies?category=DISINFECTION"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Projects",
+      "item": [
+        {
+          "name": "Create Municipal Project",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "var jsonData = pm.response.json();",
+                  "pm.collectionVariables.set('projectId', jsonData.id);",
+                  "pm.test('Status is 201', function () {",
+                  "    pm.response.to.have.status(201);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/projects",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"ETA Test Municipal\",\n  \"location\": \"Test City, Brazil\",\n  \"projectType\": \"MUNICIPAL\",\n  \"capacityM3PerDay\": 10000,\n  \"waterSource\": {\n    \"sourceType\": \"RIVER\",\n    \"turbidityNtu\": 50,\n    \"tdsMgL\": 300,\n    \"ph\": 7.2,\n    \"ironMgL\": 0.3,\n    \"bacterialCount\": 500\n  },\n  \"selectedTechnologyIds\": [\n    \"a1000000-0000-0000-0000-000000000003\",\n    \"a1000000-0000-0000-0000-000000000004\",\n    \"a1000000-0000-0000-0000-000000000005\",\n    \"a1000000-0000-0000-0000-000000000013\"\n  ]\n}"
+            }
+          }
+        },
+        {
+          "name": "Get Project",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/projects/{{projectId}}"
+          }
+        }
+      ]
+    },
+    {
+      "name": "Budget",
+      "item": [
+        {
+          "name": "Calculate Budget (defaults)",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/projects/{{projectId}}/budget/calculate",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            }
+          }
+        },
+        {
+          "name": "Calculate Budget (custom params)",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/projects/{{projectId}}/budget/calculate",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"contingencyPercent\": 20,\n  \"electricityRatePerKwh\": 0.12,\n  \"operatingDaysPerYear\": 350,\n  \"plantUtilizationFactor\": 0.85\n}"
+            }
+          }
+        },
+        {
+          "name": "Get Budget",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/projects/{{projectId}}/budget"
+          }
+        },
+        {
+          "name": "Export Budget PDF",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/budget/export/pdf",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"projectId\": \"{{projectId}}\"\n}"
+            }
+          }
+        },
+        {
+          "name": "Export Budget Excel",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/budget/export/excel",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"projectId\": \"{{projectId}}\"\n}"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

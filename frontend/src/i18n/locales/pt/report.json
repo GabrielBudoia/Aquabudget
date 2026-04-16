@@ -1,0 +1,29 @@
+{
+  "title": "Relatório",
+  "subtitle": "Preview e exportação do relatório final",
+  "config": {
+    "title": "Configurações do Relatório",
+    "show_cover": "Página de Capa",
+    "show_summary": "Sumário Executivo",
+    "show_capex_table": "Tabela CAPEX",
+    "show_chart": "Gráfico de Custos",
+    "show_assumptions": "Premissas e Notas"
+  },
+  "company": {
+    "title": "Dados da Empresa",
+    "name": "Nome da Empresa",
+    "logo": "Logótipo",
+    "upload_logo": "Carregar logótipo",
+    "logo_hint": "PNG ou SVG, máx. 2MB"
+  },
+  "preview": {
+    "title": "Preview do Relatório",
+    "cover_title": "Orçamento de Projeto",
+    "prepared_by": "Preparado por",
+    "date": "Data",
+    "executive_summary": "Sumário Executivo",
+    "assumptions": "Premissas"
+  },
+  "assumptions_text": "Os valores apresentados são estimativas baseadas em custos unitários de referência para o mercado ibérico. Valores finais dependem de especificações detalhadas, local de implantação e condições contratuais.",
+  "export_success": "Ficheiro exportado com sucesso!"
+}

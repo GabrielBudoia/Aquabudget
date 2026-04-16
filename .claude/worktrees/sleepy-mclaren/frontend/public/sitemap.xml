@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Home -->
+  <url>
+    <loc>https://aquabudget.app/</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Projetos -->
+  <url>
+    <loc>https://aquabudget.app/projetos</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Calculadora -->
+  <url>
+    <loc>https://aquabudget.app/calculadora</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Sobre -->
+  <url>
+    <loc>https://aquabudget.app/sobre</loc>
+    <lastmod>2026-04-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+  <!--
+    NOTA: Páginas de projetos individuais (/projetos/:id) são geradas
+    dinamicamente e devem ser adicionadas aqui via script de build
+    quando o volume de projetos públicos justificar.
+    Exemplo:
+    <url>
+      <loc>https://aquabudget.app/projetos/exemplo-eta-potavel</loc>
+      <lastmod>2026-04-15</lastmod>
+      <changefreq>weekly</changefreq>
+      <priority>0.7</priority>
+    </url>
+  -->
+
+</urlset>

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "ultrafiltration",
+    "name": "Ultrafiltração (UF)",
+    "description": "Membranas de ultrafiltração para remoção de sólidos suspensos e colóides.",
+    "category": "filtration",
+    "applicableTypes": ["industrial", "municipal", "ETAR"],
+    "unitCostPerM3Day": 42.5,
+    "capexBase": 185000,
+    "opexAnnualPct": 0.035,
+    "icon": "filter"
+  },
+  {
+    "id": "sand-filtration",
+    "name": "Filtração em Areia",
+    "description": "Filtros de areia multicamada para remoção de partículas e turbidez.",
+    "category": "filtration",
+    "applicableTypes": ["industrial", "municipal", "ETAR"],
+    "unitCostPerM3Day": 18.0,
+    "capexBase": 65000,
+    "opexAnnualPct": 0.02,
+    "icon": "layers"
+  },
+  {
+    "id": "coagulation-flocculation",
+    "name": "Coagulação/Floculação",
+    "description": "Processo químico para agregação de partículas coloidais em flóculos.",
+    "category": "filtration",
+    "applicableTypes": ["industrial", "municipal"],
+    "unitCostPerM3Day": 12.5,
+    "capexBase": 45000,
+    "opexAnnualPct": 0.025,
+    "icon": "droplets"
+  },
+  {
+    "id": "membrane-bioreactor",
+    "name": "Biorreator de Membrana (MBR)",
+    "description": "Combinação de tratamento biológico com separação por membranas.",
+    "category": "biological",
+    "applicableTypes": ["industrial", "municipal", "ETAR"],
+    "unitCostPerM3Day": 85.0,
+    "capexBase": 320000,
+    "opexAnnualPct": 0.05,
+    "icon": "activity"
+  },
+  {
+    "id": "activated-sludge",
+    "name": "Lamas Ativadas",
+    "description": "Tratamento biológico aeróbio clássico com tanque de arejamento.",
+    "category": "biological",
+    "applicableTypes": ["municipal", "ETAR"],
+    "unitCostPerM3Day": 32.0,
+    "capexBase": 120000,
+    "opexAnnualPct": 0.04,
+    "icon": "wind"
+  },
+  {
+    "id": "uv-disinfection",
+    "name": "Desinfeção UV",
+    "description": "Irradiação ultravioleta para inativação de microrganismos patogénicos.",
+    "category": "disinfection",
+    "applicableTypes": ["industrial", "municipal", "ETAR"],
+    "unitCostPerM3Day": 8.5,
+    "capexBase": 38000,
+    "opexAnnualPct": 0.015,
+    "icon": "sun"
+  },
+  {
+    "id": "chlorination",
+    "name": "Cloragem",
+    "description": "Desinfeção química com cloro gasoso ou hipoclorito para água potável.",
+    "category": "disinfection",
+    "applicableTypes": ["municipal"],
+    "unitCostPerM3Day": 4.0,
+    "capexBase": 22000,
+    "opexAnnualPct": 0.02,
+    "icon": "flask-conical"
+  },
+  {
+    "id": "ozonation",
+    "name": "Ozonização",
+    "description": "Oxidação avançada com ozono para remoção de micropoluentes.",
+    "category": "disinfection",
+    "applicableTypes": ["industrial", "municipal"],
+    "unitCostPerM3Day": 22.0,
+    "capexBase": 110000,
+    "opexAnnualPct": 0.045,
+    "icon": "zap"
+  },
+  {
+    "id": "sludge-thickening",
+    "name": "Espessamento de Lamas",
+    "description": "Concentração gravitacional de lamas para redução de volume.",
+    "category": "sludge",
+    "applicableTypes": ["municipal", "ETAR"],
+    "unitCostPerM3Day": 6.0,
+    "capexBase": 28000,
+    "opexAnnualPct": 0.018,
+    "icon": "compress"
+  },
+  {
+    "id": "sludge-dewatering",
+    "name": "Desidratação de Lamas",
+    "description": "Prensa de parafuso ou centrífuga para desidratação mecânica de lamas.",
+    "category": "sludge",
+    "applicableTypes": ["industrial", "municipal", "ETAR"],
+    "unitCostPerM3Day": 9.5,
+    "capexBase": 55000,
+    "opexAnnualPct": 0.022,
+    "icon": "gauge"
+  }
+]

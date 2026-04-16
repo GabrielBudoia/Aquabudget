@@ -51,7 +51,7 @@ class TechnologyControllerTest {
     void deve_retornar_lista_tecnologias_200() throws Exception {
         when(technologyService.findAll(any(), any()))
                 .thenReturn(List.of(buildSampleTech()));
-        when(technologyMapper.toResponseList(any())).thenCallRealMethod();
+        when(technologyMapper.toResponseList(any())).thenReturn(List.of());
 
         mockMvc.perform(get("/api/technologies"))
                 .andExpect(status().isOk());

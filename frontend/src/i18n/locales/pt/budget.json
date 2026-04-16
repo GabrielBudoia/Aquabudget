@@ -1,0 +1,38 @@
+{
+  "title": "Orçamento",
+  "subtitle": "Análise CAPEX/OPEX detalhada",
+  "capex": "CAPEX",
+  "opex": "OPEX Anual",
+  "total": "Total",
+  "subtotal": "Subtotal",
+  "contingency": "Contingência ({{pct}}%)",
+  "table": {
+    "technology": "Tecnologia",
+    "category": "Categoria",
+    "capex_value": "CAPEX (€)",
+    "opex_value": "OPEX/ano (€)"
+  },
+  "chart": {
+    "title": "Distribuição de Custos CAPEX",
+    "by_category": "Por categoria"
+  },
+  "scenarios": {
+    "title": "Comparação de Cenários",
+    "scenario_a": "Cenário A",
+    "scenario_b": "Cenário B",
+    "add_scenario": "Adicionar Cenário",
+    "save_current": "Guardar como {{label}}"
+  },
+  "categories": {
+    "filtration": "Filtração",
+    "disinfection": "Desinfeção",
+    "biological": "Biológico",
+    "sludge": "Lamas",
+    "contingency": "Contingência"
+  },
+  "export": {
+    "title": "Exportar",
+    "pdf_label": "PDF",
+    "excel_label": "Excel"
+  }
+}

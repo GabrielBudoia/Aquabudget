@@ -1,0 +1,31 @@
+{
+  "title": "Dashboard",
+  "subtitle": "Visión general de sus proyectos",
+  "metrics": {
+    "total_projects": "Total de Proyectos",
+    "active_projects": "Proyectos Activos",
+    "avg_capex": "CAPEX Medio",
+    "avg_opex": "OPEX Medio Anual"
+  },
+  "table": {
+    "project": "Proyecto",
+    "client": "Cliente",
+    "type": "Tipo",
+    "flow_rate": "Caudal",
+    "capex": "CAPEX",
+    "opex": "OPEX/año",
+    "status": "Estado",
+    "updated": "Actualizado",
+    "actions": "Acciones"
+  },
+  "empty": {
+    "title": "Sin proyectos",
+    "description": "Comience creando su primer presupuesto.",
+    "action": "Nuevo Presupuesto"
+  },
+  "filter": {
+    "all_status": "Todos los estados",
+    "all_types": "Todos los tipos",
+    "search_placeholder": "Buscar proyecto o cliente..."
+  }
+}

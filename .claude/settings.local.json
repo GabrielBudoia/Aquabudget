@@ -9,7 +9,12 @@
       "Bash(cp /c/Users/gabbu/Desktop/TFG/aquasense-backend/mvnw.cmd /c/Users/gabbu/Aquabudget/backend/mvnw.cmd)",
       "Bash(chmod +x mvnw)",
       "Bash(./mvnw compile:*)",
-      "Bash(./mvnw dependency:resolve -Dartifact=com.openhtmltopdf:openhtmltopdf-pdfbox:1.0.10 -U)"
+      "Bash(./mvnw dependency:resolve -Dartifact=com.openhtmltopdf:openhtmltopdf-pdfbox:1.0.10 -U)",
+      "Bash(./mvnw test:*)",
+      "Read(//c/Users/gabbu/Desktop/**)",
+      "Bash(npm install:*)",
+      "Bash(node -e \"require\\('./node_modules/react-helmet-async/dist/index.cjs.js'\\)\")",
+      "Bash(npx tsc:*)"
     ]
   }
 }

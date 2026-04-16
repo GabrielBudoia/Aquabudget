@@ -1,0 +1,41 @@
+{
+  "app_name": "Aquabudget",
+  "nav": {
+    "dashboard": "Dashboard",
+    "new_project": "Novo Orçamento",
+    "technologies": "Tecnologias",
+    "budget": "Orçamento",
+    "report": "Relatório"
+  },
+  "actions": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "next": "Seguinte",
+    "back": "Voltar",
+    "confirm": "Confirmar",
+    "export_pdf": "Exportar PDF",
+    "export_excel": "Exportar Excel",
+    "add": "Adicionar",
+    "close": "Fechar",
+    "view_budget": "Ver Orçamento"
+  },
+  "status": {
+    "draft": "Rascunho",
+    "in_progress": "Em Curso",
+    "completed": "Concluído",
+    "archived": "Arquivado"
+  },
+  "errors": {
+    "required": "Campo obrigatório",
+    "min_value": "Valor mínimo: {{min}}",
+    "max_value": "Valor máximo: {{max}}",
+    "generic": "Ocorreu um erro. Por favor tente novamente."
+  },
+  "confirm_delete": "Tem a certeza que deseja eliminar?",
+  "confirm_delete_desc": "Esta ação não pode ser revertida.",
+  "loading": "A carregar...",
+  "no_data": "Sem dados",
+  "language": "Idioma"
+}

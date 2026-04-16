@@ -1,0 +1,29 @@
+{
+  "title": "Informe",
+  "subtitle": "Vista previa y exportación del informe final",
+  "config": {
+    "title": "Configuración del Informe",
+    "show_cover": "Página de Portada",
+    "show_summary": "Resumen Ejecutivo",
+    "show_capex_table": "Tabla CAPEX",
+    "show_chart": "Gráfico de Costes",
+    "show_assumptions": "Premisas y Notas"
+  },
+  "company": {
+    "title": "Datos de la Empresa",
+    "name": "Nombre de la Empresa",
+    "logo": "Logotipo",
+    "upload_logo": "Cargar logotipo",
+    "logo_hint": "PNG o SVG, máx. 2MB"
+  },
+  "preview": {
+    "title": "Vista Previa del Informe",
+    "cover_title": "Presupuesto de Proyecto",
+    "prepared_by": "Preparado por",
+    "date": "Fecha",
+    "executive_summary": "Resumen Ejecutivo",
+    "assumptions": "Premisas"
+  },
+  "assumptions_text": "Los valores presentados son estimaciones basadas en costes unitarios de referencia para el mercado ibérico. Los valores finales dependen de especificaciones detalladas, ubicación de implantación y condiciones contractuales.",
+  "export_success": "¡Archivo exportado con éxito!"
+}
