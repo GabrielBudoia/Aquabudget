@@ -1,0 +1,48 @@
+{
+  "new_project": "New Project",
+  "edit_project": "Edit Project",
+  "steps": {
+    "step1": "Client Info",
+    "step2": "Project Type",
+    "step3": "Flow Rate",
+    "step4": "Water Quality"
+  },
+  "fields": {
+    "client_name": "Client Name",
+    "project_name": "Project Name",
+    "location": "Location",
+    "notes": "Notes",
+    "project_type": "Project Type",
+    "flow_rate": "Design Flow Rate",
+    "flow_rate_hint": "Enter the flow rate in m³/day",
+    "water_quality": "Influent Water Quality"
+  },
+  "placeholders": {
+    "client_name": "e.g. City Water Authority",
+    "project_name": "e.g. North WTP Expansion",
+    "location": "e.g. Phoenix, AZ",
+    "notes": "Additional project notes..."
+  },
+  "flow_conversion": {
+    "title": "Automatic conversion",
+    "m3_per_day": "m³/day",
+    "m3_per_hour": "m³/h",
+    "liters_per_second": "L/s"
+  },
+  "type_cards": {
+    "industrial": {
+      "label": "Industrial",
+      "description": "Industrial effluent treatment (food, chemical, pharmaceutical)."
+    },
+    "municipal": {
+      "label": "Municipal",
+      "description": "Water treatment plants (WTP) for public water supply."
+    },
+    "ETAR": {
+      "label": "WWTP",
+      "description": "Wastewater treatment plants for urban or domestic use."
+    }
+  },
+  "draft_saved": "Draft saved automatically",
+  "created_success": "Project created successfully!"
+}

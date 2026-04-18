@@ -6,6 +6,8 @@ import DashboardMetrics from '@/components/dashboard/DashboardMetrics'
 import ProjectTable from '@/components/dashboard/ProjectTable'
 import LoadingSpinner from '@/components/common/LoadingSpinner'
 import { useProjects } from '@/hooks/useProjects'
+import { SEOHead } from '@/components/seo/SEOHead'
+import { FAQJsonLd } from '@/components/seo/FAQJsonLd'
 
 /**
  * Página principal — lista de projetos e métricas
@@ -34,6 +36,13 @@ export default function DashboardPage() {
 
   return (
     <div className="space-y-6">
+      <SEOHead
+        title="Dashboard — Aquabudget | Orçamentação de ETAs"
+        description="Gerencie os seus projetos de orçamentação para Estações de Tratamento de Água. Veja métricas, crie novos projetos e exporte relatórios em PDF."
+        path="/"
+      />
+      <FAQJsonLd />
+
       {/* Cabeçalho */}
       <div className="flex items-center justify-between">
         <div>

@@ -1,49 +1,32 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
-  <!-- Home -->
+  <!--
+    Aquabudget — Sitemap
+    Gerado em: 2026-04-18
+
+    NOTA: Esta é uma SPA autenticada. Apenas a rota raiz (/) é pública
+    e indexável. As rotas /projects/* requerem autenticação (noindex).
+  -->
+
+  <!-- Aplicação principal (entrada pública) -->
   <url>
     <loc>https://aquabudget.app/</loc>
-    <lastmod>2026-04-15</lastmod>
+    <lastmod>2026-04-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
-  <!-- Projetos -->
-  <url>
-    <loc>https://aquabudget.app/projetos</loc>
-    <lastmod>2026-04-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- Calculadora -->
-  <url>
-    <loc>https://aquabudget.app/calculadora</loc>
-    <lastmod>2026-04-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Sobre -->
-  <url>
-    <loc>https://aquabudget.app/sobre</loc>
-    <lastmod>2026-04-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-
   <!--
-    NOTA: Páginas de projetos individuais (/projetos/:id) são geradas
-    dinamicamente e devem ser adicionadas aqui via script de build
-    quando o volume de projetos públicos justificar.
-    Exemplo:
-    <url>
-      <loc>https://aquabudget.app/projetos/exemplo-eta-potavel</loc>
-      <lastmod>2026-04-15</lastmod>
-      <changefreq>weekly</changefreq>
-      <priority>0.7</priority>
-    </url>
+    Rotas autenticadas — excluídas do sitemap (têm noindex nos headers):
+      /projects/new
+      /projects/:id/technologies
+      /projects/:id/budget
+      /projects/:id/report
+
+    Estas rotas estão bloqueadas em /public/robots.txt via "Disallow: /projects/".
+    Para ativar indexação de relatórios públicos no futuro, criar rotas públicas
+    separadas (ex: /report/:token) e adicioná-las aqui.
   -->
 
 </urlset>

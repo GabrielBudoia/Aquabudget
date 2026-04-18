@@ -1,0 +1,41 @@
+{
+  "app_name": "AquaBudget",
+  "nav": {
+    "dashboard": "Dashboard",
+    "new_project": "New Estimate",
+    "technologies": "Technologies",
+    "budget": "Budget",
+    "report": "Report"
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "next": "Next",
+    "back": "Back",
+    "confirm": "Confirm",
+    "export_pdf": "Export PDF",
+    "export_excel": "Export Excel",
+    "add": "Add",
+    "close": "Close",
+    "view_budget": "View Budget"
+  },
+  "status": {
+    "draft": "Draft",
+    "in_progress": "In Progress",
+    "completed": "Completed",
+    "archived": "Archived"
+  },
+  "errors": {
+    "required": "Required field",
+    "min_value": "Minimum value: {{min}}",
+    "max_value": "Maximum value: {{max}}",
+    "generic": "An error occurred. Please try again."
+  },
+  "confirm_delete": "Are you sure you want to delete?",
+  "confirm_delete_desc": "This action cannot be undone.",
+  "loading": "Loading...",
+  "no_data": "No data",
+  "language": "Language"
+}

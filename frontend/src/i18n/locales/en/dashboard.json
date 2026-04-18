@@ -1,0 +1,24 @@
+{
+  "title": "Dashboard",
+  "subtitle": "Your WTP projects at a glance",
+  "metrics": {
+    "total_projects": "Total Projects",
+    "total_capex": "Total CAPEX",
+    "avg_capacity": "Avg. Capacity",
+    "recent_activity": "Recent Activity"
+  },
+  "projects_table": {
+    "name": "Project",
+    "type": "Type",
+    "capacity": "Capacity (m³/day)",
+    "status": "Status",
+    "capex": "CAPEX",
+    "actions": "Actions",
+    "no_projects": "No projects yet. Create your first estimate.",
+    "create_first": "New Estimate"
+  },
+  "welcome": {
+    "title": "Welcome to AquaBudget",
+    "description": "Parametric cost estimation for water treatment plants based on EPA/ASCE benchmarks."
+  }
+}

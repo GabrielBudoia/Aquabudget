@@ -1,0 +1,14 @@
+{
+  "title": "Report",
+  "subtitle": "Export your estimate",
+  "preview": "Preview",
+  "config": {
+    "title": "Report Settings",
+    "company_logo": "Company Logo",
+    "include_opex": "Include OPEX breakdown",
+    "include_chart": "Include cost chart",
+    "currency": "Currency",
+    "notes": "Additional Notes"
+  },
+  "disclaimer": "This is a parametric estimate based on EPA/ASCE benchmark data. Actual costs may vary ±20% depending on site conditions."
+}

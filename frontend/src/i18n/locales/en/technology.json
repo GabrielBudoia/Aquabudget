@@ -1,0 +1,33 @@
+{
+  "title": "Treatment Technologies",
+  "subtitle": "Select technologies for your project",
+  "filter": {
+    "all": "All",
+    "source_type": "Water Source",
+    "category": "Category"
+  },
+  "categories": {
+    "PRETREATMENT": "Pre-treatment",
+    "PRIMARY": "Primary",
+    "SECONDARY": "Secondary",
+    "TERTIARY": "Tertiary",
+    "DISINFECTION": "Disinfection",
+    "ADVANCED": "Advanced"
+  },
+  "source_types": {
+    "RIVER": "River",
+    "GROUNDWATER": "Groundwater",
+    "SEAWATER": "Seawater",
+    "WASTEWATER": "Wastewater"
+  },
+  "card": {
+    "base_cost": "Base cost",
+    "per_m3_day": "per m³/day",
+    "energy": "Energy",
+    "kwh_per_m3": "kWh/m³",
+    "applicable_sources": "Applicable for"
+  },
+  "selected_count": "{{count}} technology selected",
+  "selected_count_plural": "{{count}} technologies selected",
+  "calculate_budget": "Calculate Budget"
+}

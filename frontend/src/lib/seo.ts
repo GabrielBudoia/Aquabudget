@@ -19,54 +19,53 @@ export interface PageSEO {
   keywords?: string[]
 }
 
+// Rotas reais da aplicação Aquabudget
 export const PAGE_SEO: Record<string, PageSEO> = {
-  home: {
+  dashboard: {
     title: 'Aquabudget — Orçamentação para ETAs Industriais',
     description:
-      'Calcule o custo de uma planta de tratamento de água em minutos. Ferramenta profissional para engenheiros e empresas do setor hídrico.',
+      'Plataforma profissional de orçamentação para Estações de Tratamento de Água. ' +
+      'Calcule custos, gere relatórios e exporte orçamentos detalhados em PDF.',
     path: '/',
     keywords: [
       'orçamento planta tratamento água',
       'calculadora ETA industrial',
       'water treatment cost estimator',
+      'software orçamento ETA',
     ],
   },
-  projetos: {
-    title: 'Meus Projetos — Orçamentos de ETAs | Aquabudget',
+  newProject: {
+    title: 'Novo Projeto de ETA | Aquabudget',
     description:
-      'Gerencie todos os seus orçamentos de estações de tratamento de água. Crie, edite e exporte projetos de ETA industrial.',
-    path: '/projetos',
-    keywords: ['projetos ETA', 'gestão orçamentos tratamento água'],
-  },
-  calculadora: {
-    title: 'Calculadora de ETA — Estimativa de Custo Industrial | Aquabudget',
-    description:
-      'Calcule o custo de uma planta de tratamento de água. Insira a capacidade, o tipo de tratamento e obtenha uma estimativa detalhada do orçamento.',
-    path: '/calculadora',
-    keywords: [
-      'calculadora ETA industrial',
-      'calcular custo ETA',
-      'estimativa custo planta tratamento água',
-    ],
-  },
-  sobre: {
-    title: 'Sobre o Aquabudget — Plataforma de Orçamentação para ETAs',
-    description:
-      'Conheça o Aquabudget: a plataforma profissional para engenheiros e empresas calcularem o custo de estações de tratamento de água industriais.',
-    path: '/sobre',
-  },
-  login: {
-    title: 'Entrar — Aquabudget',
-    description: 'Acesse a sua conta no Aquabudget.',
-    path: '/login',
+      'Crie um novo orçamento para Estação de Tratamento de Água. ' +
+      'Defina o cliente, tipo de projeto e características da água.',
+    path: '/projects/new',
     noIndex: true,
   },
-}
-
-// Gera título formatado com template
-export function formatTitle(title: string): string {
-  if (title === PAGE_SEO.home.title) return title
-  return title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`
+  technologies: {
+    title: 'Tecnologias de Tratamento | Aquabudget',
+    description:
+      'Selecione as tecnologias de tratamento de água para o seu projeto. ' +
+      'Configure filtragem, dosagem química e sistemas de automação.',
+    path: '/projects/:id/technologies',
+    noIndex: true,
+  },
+  budget: {
+    title: 'Orçamento do Projeto | Aquabudget',
+    description:
+      'Visualize e analise o orçamento detalhado da ETA. ' +
+      'Custos CAPEX e OPEX por categoria com gráficos interativos.',
+    path: '/projects/:id/budget',
+    noIndex: true,
+  },
+  report: {
+    title: 'Relatório e Exportação PDF | Aquabudget',
+    description:
+      'Exporte o relatório completo do orçamento da ETA em PDF. ' +
+      'Resumo executivo, lista de materiais e breakdown de custos.',
+    path: '/projects/:id/report',
+    noIndex: true,
+  },
 }
 
 // Gera URL canônica absoluta

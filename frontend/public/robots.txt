@@ -1,7 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /projects/
 Disallow: /api/
-Disallow: /login
-Disallow: /admin
 
 Sitemap: https://aquabudget.app/sitemap.xml

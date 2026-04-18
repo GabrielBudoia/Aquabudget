@@ -1,6 +1,7 @@
 import { useNavigate } from 'react-router-dom'
 import { useTranslation } from 'react-i18next'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
+import { SEOHead } from '@/components/seo/SEOHead'
 import StepIndicator from '@/components/project-form/StepIndicator'
 import Step1ClientInfo from '@/components/project-form/Step1ClientInfo'
 import Step2ProjectType from '@/components/project-form/Step2ProjectType'
@@ -64,6 +65,12 @@ export default function NewProjectPage() {
 
   return (
     <div className="mx-auto max-w-2xl space-y-6">
+      <SEOHead
+        title="Novo Projeto de ETA | Aquabudget"
+        description="Crie um novo orçamento para Estação de Tratamento de Água. Preencha os dados do cliente, tipo de projeto e características da água."
+        path="/projects/new"
+        noIndex={true}
+      />
       <div>
         <h1 className="text-2xl font-bold tracking-tight">{t('new_project')}</h1>
       </div>

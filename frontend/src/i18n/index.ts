@@ -2,6 +2,14 @@ import i18n from 'i18next'
 import { initReactI18next } from 'react-i18next'
 import LanguageDetector from 'i18next-browser-languagedetector'
 
+// EN
+import enCommon from './locales/en/common.json'
+import enDashboard from './locales/en/dashboard.json'
+import enProject from './locales/en/project.json'
+import enTechnology from './locales/en/technology.json'
+import enBudget from './locales/en/budget.json'
+import enReport from './locales/en/report.json'
+
 // PT
 import ptCommon from './locales/pt/common.json'
 import ptDashboard from './locales/pt/dashboard.json'
@@ -23,6 +31,14 @@ i18n
   .use(initReactI18next)
   .init({
     resources: {
+      en: {
+        common: enCommon,
+        dashboard: enDashboard,
+        project: enProject,
+        technology: enTechnology,
+        budget: enBudget,
+        report: enReport,
+      },
       pt: {
         common: ptCommon,
         dashboard: ptDashboard,
@@ -40,8 +56,8 @@ i18n
         report: esReport,
       },
     },
-    lng: 'pt',
-    fallbackLng: 'pt',
+    lng: 'en',
+    fallbackLng: 'en',
     defaultNS: 'common',
     interpolation: { escapeValue: false },
   })

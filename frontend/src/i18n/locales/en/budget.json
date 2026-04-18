@@ -1,0 +1,49 @@
+{
+  "title": "Budget",
+  "subtitle": "Detailed CAPEX/OPEX analysis",
+  "capex": "CAPEX",
+  "opex": "Annual OPEX",
+  "total": "Total",
+  "subtotal": "Subtotal",
+  "contingency": "Contingency ({{pct}}%)",
+  "grand_total": "Grand Total",
+  "opex_ratio": "OPEX/CAPEX Ratio",
+  "table": {
+    "technology": "Technology",
+    "category": "Category",
+    "capex_value": "CAPEX ($)",
+    "opex_value": "OPEX/yr ($)",
+    "unit_cost": "Unit Cost ($/m³/day)"
+  },
+  "chart": {
+    "title": "CAPEX Cost Distribution",
+    "by_category": "By category"
+  },
+  "scenarios": {
+    "title": "Scenario Comparison",
+    "scenario_a": "Scenario A",
+    "scenario_b": "Scenario B",
+    "add_scenario": "Add Scenario",
+    "save_current": "Save as {{label}}"
+  },
+  "categories": {
+    "filtration": "Filtration",
+    "disinfection": "Disinfection",
+    "biological": "Biological",
+    "sludge": "Sludge",
+    "contingency": "Contingency"
+  },
+  "export": {
+    "title": "Export",
+    "pdf_label": "PDF",
+    "excel_label": "Excel"
+  },
+  "parameters": {
+    "title": "Calculation Parameters",
+    "contingency_pct": "Contingency (%)",
+    "electricity_rate": "Electricity Rate ($/kWh)",
+    "operating_days": "Operating Days/Year",
+    "utilization": "Plant Utilization Factor",
+    "recalculate": "Recalculate"
+  }
+}

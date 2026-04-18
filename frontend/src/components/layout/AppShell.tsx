@@ -4,6 +4,8 @@ import Sidebar from './Sidebar'
 import Topbar from './Topbar'
 import MobileNav from './MobileNav'
 import { useUiStore } from '@/store/uiStore'
+import { WebAppJsonLd } from '@/components/seo/WebAppJsonLd'
+import { GoogleAnalytics } from '@/components/seo/GoogleAnalytics'
 
 /**
  * Shell principal da aplicação:
@@ -14,6 +16,10 @@ export default function AppShell() {
 
   return (
     <div className="flex h-screen overflow-hidden bg-background">
+      {/* SEO global — carrega uma vez em toda a app */}
+      <WebAppJsonLd />
+      <GoogleAnalytics />
+
       <Sidebar collapsed={sidebarCollapsed} />
 
       <div className="flex flex-1 flex-col overflow-hidden">
